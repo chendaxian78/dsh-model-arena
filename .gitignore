@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build / archives
+dist/
+*.tgz
+*.zip
+
+# local state and secrets
+.env
+.env.*
+!.env.example
+arena.json
+*.pem
+*.key
+
+# tooling
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+.playwright/
+test-results/
+playwright-report/
+coverage/
+
+# open-source working notes, never publish
+.opensource/

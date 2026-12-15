@@ -1,0 +1,4 @@
+# 装配时把这一行插进 profile 的配置树；Client 半边由 package.json 的 dsh.client 声明。
+- insert:
+    - id: model-arena
+      name: 'dsh-model-arena'

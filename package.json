@@ -1,0 +1,61 @@
+{
+  "name": "dsh-model-arena",
+  "version": "0.6.0",
+  "description": "模型擂台：内置 27 道测评题库，浅色工作台里选题选考生并行开考；可选独立评委、客观测试、逐模型思考强度；人评优先，手动排名、存档复盘。兼容 DSH 0.3 / 3.x 客户端。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs && node scripts/build-preview.mjs",
+    "build:client": "node scripts/build-client.mjs",
+    "build:preview": "node scripts/build-preview.mjs",
+    "test": "node --test harness/host.test.mjs",
+    "test:browser": "python3 harness/interact.py",
+    "test:bank": "python3 harness/bank-check.py",
+    "test:judge": "python3 harness/judge-check.py"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "model-arena",
+    "model-evaluation",
+    "benchmark",
+    "leaderboard"
+  ],
+  "author": "chendaxian78",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chendaxian78/dsh-model-arena.git"
+  },
+  "homepage": "https://github.com/chendaxian78/dsh-model-arena#readme",
+  "bugs": {
+    "url": "https://github.com/chendaxian78/dsh-model-arena/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.1 <4.0.0"
+  },
+  "license": "MIT"
+}
