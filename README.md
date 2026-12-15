@@ -22,6 +22,8 @@ DSH（DeepSeek Harness）插件。装好之后左侧栏多一个「模型擂台�
 
 > 单文件预览：[`docs/preview.html`](docs/preview.html)（下载后直接浏览器打开，不需要 DSH、不需要联网）。
 
+> 完整手册：[`docs/使用说明.md`](docs/使用说明.md) · 3.0 适配记录：[`docs/客户端3.0适配说明.md`](docs/客户端3.0适配说明.md)
+
 
 ---
 
