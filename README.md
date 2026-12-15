@@ -1,12 +1,12 @@
 # 模型擂台 · dsh-model-arena 0.6.0
 
+[![CI](https://github.com/chendaxian78/dsh-model-arena/actions/workflows/ci.yml/badge.svg)](https://github.com/chendaxian78/dsh-model-arena/actions/workflows/ci.yml)
 ![DSH](https://img.shields.io/badge/DSH-0.2.1%20%E2%86%92%203.x-4f46e5)
 ![version](https://img.shields.io/badge/version-0.6.0-0f766e)
 ![license](https://img.shields.io/badge/license-MIT-334155)
 ![runtime](https://img.shields.io/badge/runtime-zero%20dependencies-64748b)
 
 一道题，多个模型同时开考；先编号盲评，再手动排名；并排阅卷，计时计费，存档复盘。0.6 是**客户端 3.0 兼容版**：清单改用官方 `engines.dsh` 兼容区间（覆盖 0.2.1 → 3.x），宿主路由适配 3.x 的 `auth` / 桌面 IPC 请求，客户端槽位注册增加失败隔离与诊断日志；评测能力与 0.5 一致，含「评委席」与客观测试。
-
 
 DSH（DeepSeek Harness）插件。装好之后左侧栏多一个「模型擂台」，点开是全屏工作台：写上题目，一排模型卡片同时流式作答，答卷里的 Markdown、代码块、表格直接渲染；模型先按 01 / 02 编号、藏起身份，看完再一个个揭秘；名次不靠算法，你自己拖。
 
